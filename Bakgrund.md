@@ -49,8 +49,8 @@ För att hålla ett kontinuerligt flöde i arbetsprocessen och se till att produ
 Jag kommer i resultatdelen att presentera frågorna och svaren inom dessa block med tillhörande underdelar:
 
 * Continuous Development
-  -Plan 
-  -Code
+  - Plan 
+  - Code
 Continuous Integration / Continuous Testing
 Build
 Test
