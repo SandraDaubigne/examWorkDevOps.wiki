@@ -1,5 +1,3 @@
-### Bakgrund
-
 #### DevOps som filosofi/mindset
 I en tid där tekniken växer mer och mer för varje dag blir behovet större och större. Detta visar sig på marknaden i form av att yrkesförberedande utbildningar blir större, efterfrågan på utvecklare ökar och fler och fler företag behöver bli mer konkurrenståliga på arbetsmarknaden. Att konkurrera på marknaden innebär att du behöver vara det företag som får jobbet. Och det som avgör om du får jobbet eller ej beror på om företaget är kända för att kunna utlova det resultat som kunden efterfrågar. 
 
