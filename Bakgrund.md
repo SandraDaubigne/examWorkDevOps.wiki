@@ -24,16 +24,7 @@ Deploy
 Operate
 Monitor
 
-![](https://www.redhat.com/cms/managed-files/ci-cd-flow-desktop_1.png)
-
-
-
-
-
-
-
-
-
+![](https://devopedia.org/images/article/54/7602.1513404277.png)
 Figur 1 - DevOps Logga (Devopedia, 2021)
 
 
@@ -41,26 +32,15 @@ DevOps historik
 DevOps filosofins uppkomst kommer från ett av det största grundproblem som filosofin ville lösa; att få team att kommunicera och samarbeta bättre med varandra. Detta avsåg kommunikationen främst mellan två specifika team; Development(utvecklare) och Operations(Drift). Filosofin gavs därför namnet till DevOps, som är en sammanslagning av förkortningarna till respektive team. Dev för developement och Ops för Operations som också illustreras i figur 2. 
 
 Figur 2 - Visar namnet DevOps historik (SQLIndia, 2021)
-
-
-
+![](https://www.guru99.com/images/2-2017/092917_0812_DevOpsTrain1.png)
 
 Ett annat problem var också att teamen lade alldeles för stor tid till att testa, integrera eller designa produkten istället för att faktiskt bygga den. När allting dessutom sköts manuellt fanns mycket utrymme för fel och buggar när produkten sedan skulle lanseras till användarna. (SQLIndia, 2021)
 
 Gruppindelning inom DevOps
 Det allra vanligaste sätten att gruppera dessa delar inom DevOps är att dela in dem i följande grupper som visas i figur 3.
 
-
-
-
-
-
-
-
-
 Figur 3 - Visar de olika grupperna inom DevOps ( Edureca, 2021)
-
-
+![](https://d1jnx9ba8s6j9r.cloudfront.net/blog/wp-content/uploads/2019/06/44.png)
 
 Continuous = kontinuerlig. 
 Continuous är ett ord som återkommer i varannan mening inom DevOps. Just detta visar på att det viktigaste innehållet i DevOps är att hålla ett konstant flöde i processen, genom kontinuerligt. Det kontinuerliga flödet symboliseras i DevOps symbol som ett evighetstecken. 
@@ -68,9 +48,9 @@ För att hålla ett kontinuerligt flöde i arbetsprocessen och se till att produ
 
 Jag kommer i resultatdelen att presentera frågorna och svaren inom dessa block med tillhörande underdelar:
 
-Continuous Development
-Plan 
-Code
+* Continuous Development
+  -Plan 
+  -Code
 Continuous Integration / Continuous Testing
 Build
 Test
