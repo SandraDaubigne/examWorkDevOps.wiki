@@ -1,5 +1,3 @@
-### Avgränsningar
-
 #### Vad ingår i detta arbete? 
 Det relevanta för att få svar på mina frågor kommer att ligga i hur DevOps sker steg för steg rent praktiskt. Detta är ett arbete som skaffar kunskaper kring DevOps på det sätt som gör att det går att arbeta med det praktiskt. Det kommer att visa de allra största block inom DevOps.
 
